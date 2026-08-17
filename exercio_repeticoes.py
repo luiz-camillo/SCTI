@@ -12,3 +12,6 @@ pontEmp = empates * 1
 print(f"O time teve {vitorias} vitórias no campeonato, {empates} empates e {derrotas} derrotas, totalizando a somatória de {pontEmp+pontVit} pontos")
 
 
+
+
+
